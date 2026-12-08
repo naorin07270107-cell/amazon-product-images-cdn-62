@@ -1,0 +1,1 @@
+Amazon product image CDN upload repository
